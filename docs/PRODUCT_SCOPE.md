@@ -37,18 +37,16 @@ El MVP se diseña para una instalación personal y un docente principal. No incl
 - Distinguir observación del docente, sugerencia de IA y decisión aprobada.
 - No inferir diagnósticos ni inventar capacidades o limitaciones.
 
-## Fuentes iniciales del cliente
-Inventario recibido:
+## Fuentes iniciales identificadas
 1. Ley 115 de 1994.
 2. Ley 181 de 1995.
 3. Ley 934 de 2004.
 4. Lineamientos Curriculares de Educación Física (2000).
-5. Orientaciones Pedagógicas del MEN, Documento 15 (2010).
-6. Orientaciones Curriculares del MEN (2022).
-7. PEI y SIEE vigentes (pendientes de entrega).
-8. Orientaciones de Educación Física de la Secretaría de Educación de Bogotá.
+5. Orientaciones Pedagógicas para la Educación Física, Recreación y Deporte — Documento No. 15 (2010).
+6. Orientaciones curriculares para la educación física, recreación y deportes en educación básica y media (MEN; año editorial por confirmar en el PDF).
+7. Orientaciones para el área de Educación Física, Recreación y Deporte de la Secretaría de Educación del Distrito (2014).
 
-Los archivos originales de los seis primeros documentos están disponibles para el equipo, pero deben incorporarse solo después de verificar procedencia, versión, vigencia y metadatos. PEI y SIEE quedan como dependencias del cliente. No incluir copias privadas en Git.
+El inventario preliminar y sus fuentes institucionales están en [Catálogo de fuentes](KNOWLEDGE_BASE/SOURCE_CATALOG.md). La identificación de una publicación no equivale a validar exhaustivamente su vigencia o la integridad de la copia local del cliente. PEI, SIEE, planes de área y formatos institucionales siguen pendientes de entrega. Los documentos privados no se suben al repositorio.
 
 ## Criterios de éxito del MVP
 - Importar PDF/DOCX autorizados y mostrar errores de extracción.
