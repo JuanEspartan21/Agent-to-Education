@@ -1,29 +1,29 @@
 # Catálogo de fuentes educativas
 
 **Proyecto:** JARVIS / Agent-to-Education  
-**Corte de inventario:** 26 de diciembre de 2026  
-**Alcance de esta revisión:** inventario de archivos que aparecen en la rama `main` y organización lógica de la biblioteca.  
-**Limitación:** los seis PDF están presentes en GitHub, pero esta revisión de repositorio solo permitió leer el árbol y los metadatos Git; no permitió descargar/inspeccionar el contenido binario de los PDF. Por tanto, los nombres se asignan por denominación de archivo y deben confirmarse contra portada, créditos y contenido.
+**Corte de inventario:** 27 de diciembre de 2026  
+**Alcance:** archivos visibles en la rama `main` y clasificación preliminar.  
+**Limitación:** los PDF se identifican por nombre, metadatos Git y referencias institucionales; no se ha completado la inspección local de portada/contenido ni el cálculo SHA-256 de sus bytes.
 
 ## Criterios
 
 - **Norma jurídica:** disposición obligatoria expedida por autoridad competente.
 - **Referente curricular:** documento técnico que orienta el currículo.
 - **Orientación pedagógica:** documento metodológico o de apoyo; no equivale a una ley.
-- **SHA Git:** identificador del blob de GitHub, no es un hash SHA-256 del archivo. No usarlo como verificación criptográfica de integridad descargada.
-- **Estado:** «archivo presente» confirma que el PDF está en la rama consultada, no que su contenido, edición o vigencia estén validados.
+- **SHA Git:** identificador del blob de GitHub, no es SHA-256 del archivo.
+- **Archivo presente** no significa que su contenido, edición o vigencia estén validados.
 
-## Inventario de archivos presentes
+## Inventario en `main`
 
-| ID | Documento identificado | Clasificación | Archivo actual en el repositorio | Tamaño | SHA del blob Git | Estado |
+| ID | Identificación preliminar | Clasificación | Archivo | Tamaño | Blob SHA Git | Estado |
 |---|---|---|---|---:|---|---|
-| SRC-001 | Ley 115 de 1994 — Ley General de Educación | Norma jurídica | `docs/Ley_115_de_1994.pdf` | 365,056 bytes | `bfe7f05d88289ff2425e46557740edcd16f55ec8` | Archivo presente. Pendiente inspección de edición, contenido, integridad y modificaciones. |
-| SRC-002 | Ley 181 de 1995 — Sistema Nacional del Deporte | Norma jurídica | `docs/Ley_181_de_1995.pdf` | 134,184 bytes | `76697e69e756dd3e167022396af5b8deb3baf75f` | Archivo presente. Pendiente inspección de edición, contenido, integridad y modificaciones. |
-| SRC-003 | Ley 934 de 2004 — Política de Desarrollo Nacional de la Educación Física | Norma jurídica | `docs/Ley_934_de_2004.pdf` | 73,811 bytes | `1397626a37ecc94148947238e51e8df6e2f904b1` | Archivo presente. Pendiente inspección de edición, contenido, integridad y modificaciones. |
-| SRC-004 | Educación Física, Recreación y Deportes — Serie Lineamientos Curriculares (identificación por nombre de recurso MEN) | Referente curricular | `docs/articles-339975_recurso_15.pdf` | 6,319,125 bytes | `5d6d85c35fc99b1388303c764134450035a1c6ed` | Archivo presente. Confirmar título exacto, año y edición en portada/créditos. |
-| SRC-005 | Orientaciones Pedagógicas para la Educación Física, Recreación y Deporte — Documento No. 15 (identificación por nombre de archivo MEN) | Orientación pedagógica | `docs/articles-340033_archivo_pdf_Orientaciones_EduFisica_Rec_Deporte.pdf` | 989,653 bytes | `5c6fac808b099d620e448079de1168edc8be61fa` | Archivo presente. Confirmar portada, créditos, fecha y edición. |
-| SRC-006 | Orientaciones curriculares para la educación física, recreación y deportes en educación básica y media (identificación por recurso MEN) | Referente / orientación curricular | `docs/articles-411706_recurso_3.pdf` | 22,316,933 bytes | `4af9dfdf4974c1159d4fcb44285718874c2a0670` | Archivo presente. Confirmar portada, año editorial, créditos y edición. |
-| SRC-007 | Orientaciones SED Bogotá para Educación Física, Recreación y Deporte | Orientación pedagógica territorial | **No aparece como archivo en la rama main** | — | — | Solo se había identificado un enlace de repositorio/catálogo externo. Incorporar el PDF únicamente después de confirmar edición y procedencia. |
+| SRC-001 | Ley 115 de 1994 — Ley General de Educación | Norma jurídica | `docs/Ley_115_de_1994.pdf` | 365,056 B | `bfe7f05d88289ff2425e46557740edcd16f55ec8` | Presente; falta verificar edición, contenido y modificaciones. |
+| SRC-002 | Ley 181 de 1995 — Sistema Nacional del Deporte | Norma jurídica | `docs/Ley_181_de_1995.pdf` | 134,184 B | `76697e69e756dd3e167022396af5b8deb3baf75f` | Presente; falta verificar edición, contenido y modificaciones. |
+| SRC-003 | Ley 934 de 2004 — Política de Desarrollo Nacional de la Educación Física | Norma jurídica | `docs/Ley_934_de_2004.pdf` | 73,811 B | `1397626a37ecc94148947238e51e8df6e2f904b1` | Presente; falta verificar edición, contenido y modificaciones. |
+| SRC-004 | Educación Física, Recreación y Deportes — Serie Lineamientos Curriculares (identificación preliminar por recurso MEN) | Referente curricular | `docs/articles-339975_recurso_15.pdf` | 6,319,125 B | `5d6d85c35fc99b1388303c764134450035a1c6ed` | Presente; confirmar portada, título exacto, año y edición. |
+| SRC-005 | Orientaciones Pedagógicas para la Educación Física, Recreación y Deporte — Documento No. 15 (identificación por nombre de archivo) | Orientación pedagógica | `docs/articles-340033_archivo_pdf_Orientaciones_EduFisica_Rec_Deporte.pdf` | 989,653 B | `5c6fac808b099d620e448079de1168edc8be61fa` | Presente; confirmar portada, créditos, fecha y edición. |
+| SRC-006 | Orientaciones curriculares para la educación física, recreación y deportes en educación básica y media (identificación preliminar por recurso MEN) | Referente / orientación curricular | `docs/articles-411706_recurso_3.pdf` | 22,316,933 B | `4af9dfdf4974c1159d4fcb44285718874c2a0670` | Presente; confirmar portada, créditos, fecha y edición. |
+| SRC-007 | Documento aún no identificado; posible fuente territorial o complemento del corpus | Pendiente de clasificación | `docs/articles-379705_recurso_10.pdf` | 22,506,791 B | `91940f79dd290a2a3d3d22ed3273c6006b9127d8` | Nuevo archivo detectado en commit `90ed122`; PDF recuperado en base64 desde GitHub, pero aún no inspeccionado semánticamente. No asignar a SED Bogotá sin comprobar portada y metadatos. |
 
 ## Fuentes institucionales de referencia
 
@@ -33,36 +33,35 @@
 - Lineamientos Curriculares: [MEN — Lineamientos Curriculares](https://www.mineducacion.gov.co/1780/w3-article-339975.html).
 - Documento 15: [MEN — PDF oficial](https://www.mineducacion.gov.co/1780/articles-340033_archivo_pdf_Orientaciones_EduFisica_Rec_Deporte.pdf).
 - Orientaciones Curriculares: [MEN — PDF oficial](https://www.mineducacion.gov.co/1780/articles-411706_recurso_3.pdf).
-- Orientación SED: [Catálogo Centro de Documentación SED](https://cendoc.educacionbogota.edu.co/cgi-bin/koha/opac-detail.pl?biblionumber=147) y [PDF del repositorio SED](https://repositoriosed.educacionbogota.edu.co/bitstream/001/961/1/EDUCACION_FISICA.pdf).
+- Orientaciones SED Bogotá: [Catálogo Centro de Documentación SED](https://cendoc.educacionbogota.edu.co/cgi-bin/koha/opac-detail.pl?biblionumber=147) y [PDF del repositorio SED](https://repositoriosed.educacionbogota.edu.co/bitstream/001/961/1/EDUCACION_FISICA.pdf). El catálogo identifica la obra *Orientaciones para el área de Educación Física, Recreación y Deporte: currículo para la excelencia académica y la formación integral*, publicada en Bogotá por Secretaría de Educación del Distrito y Universidad de los Andes en 2014, 57 páginas, ISBN 9789588878218. Esta referencia bibliográfica no demuestra por sí sola que SRC-007 sea ese PDF.
 
 ## Documentos institucionales pendientes
 
 | ID | Documento | Estado |
 |---|---|---|
-| INS-001 | Proyecto Educativo Institucional (PEI) | Pendiente de recepción; tratar como información institucional restringida. No subir al repositorio público. |
-| INS-002 | Sistema Institucional de Evaluación de Estudiantes (SIEE) | Pendiente de recepción; tratar como información institucional restringida. No subir al repositorio público. |
-| INS-003 | Plan de área, mallas, formatos y protocolos | Pendiente de confirmar alcance y recepción; revisar clasificación antes de almacenar. |
+| INS-001 | Proyecto Educativo Institucional (PEI) | Pendiente de recepción; información institucional restringida. No subir al repositorio público. |
+| INS-002 | Sistema Institucional de Evaluación de Estudiantes (SIEE) | Pendiente de recepción; información institucional restringida. No subir al repositorio público. |
+| INS-003 | Plan de área, mallas, formatos y protocolos | Pendiente de confirmar alcance y recepción; clasificar antes de almacenar. |
 
-## Hallazgos de organización
+## Hallazgos
 
-1. Hay **seis PDF presentes**: tres normas jurídicas y tres documentos técnicos del MEN.
-2. La orientación SED Bogotá no está cargada como PDF en la rama `main`.
-3. Los seis archivos están actualmente directamente en `docs/`; el índice de biblioteca está en `docs/KNOWLEDGE_BASE/`. Se conserva la ubicación actual de los binarios en esta actualización para evitar recrear o alterar archivos PDF sin haberlos descargado y verificado.
-4. Los nombres de archivo permiten una clasificación preliminar, pero no sustituyen la inspección de portada y contenido.
-5. El SHA que muestra el árbol Git es un identificador de objeto Git; no se ha calculado SHA-256 de los bytes originales.
-6. No se declara ninguna de las leyes como íntegramente vigente ni se certifica que los PDF sean textos consolidados.
+1. Hay **siete PDF presentes** en `docs/`: tres leyes y cuatro documentos todavía por verificar en contenido (tres recursos previamente identificados como MEN y el nuevo SRC-007).
+2. El catálogo SED confirma una obra territorial de 2014, pero todavía no se ha demostrado que el nuevo archivo corresponda a ella.
+3. Los siete PDF permanecen en `docs/`; no se han movido a subcarpetas de la biblioteca.
+4. Los nombres de archivo permiten una clasificación preliminar, no sustituyen la inspección del documento.
+5. Los SHA listados son blobs Git; no se ha calculado SHA-256 de los archivos.
+6. No se declara ninguna ley como íntegramente vigente ni se certifica que los PDF sean textos consolidados.
 
 ## Tareas de verificación pendientes
 
-- [ ] Descargar e inspeccionar los seis PDF: portada, título, emisor, fecha, edición, páginas y contenido.
+- [ ] Inspeccionar los siete PDF: portada, título, entidad emisora, fecha, edición, páginas y contenido.
 - [ ] Calcular SHA-256 local de cada archivo y registrar tamaño/fecha de descarga.
-- [ ] Comparar los PDF de leyes con textos oficiales actualizados y construir matriz de artículos modificados, adicionados o derogados.
-- [ ] Confirmar que `articles-339975_recurso_15.pdf` corresponde exactamente a los Lineamientos Curriculares de Educación Física.
-- [ ] Confirmar edición y fecha bibliográfica del Documento 15 y de las Orientaciones Curriculares.
-- [ ] Decidir si se incorpora el documento SED Bogotá y cuál edición es aplicable.
+- [ ] Comparar las leyes con textos oficiales actualizados y construir matriz de artículos modificados, adicionados o derogados.
+- [ ] Confirmar la identidad bibliográfica de SRC-004, SRC-005 y SRC-006.
+- [ ] Identificar SRC-007 y comprobar si corresponde al documento SED Bogotá de 2014 u otra fuente.
 - [ ] Recibir PEI, SIEE y documentos institucionales por canal seguro; mantenerlos fuera de Git.
 - [ ] Aprobar el catálogo con el docente antes de cargar el corpus a la futura biblioteca de JARVIS.
 
 ## Política de mantenimiento
 
-Cada documento debe tener un identificador estable, clasificación, título exacto, entidad emisora, fecha, edición, URL de origen, nombre de archivo, SHA-256 calculado localmente, fecha de consulta, estado de verificación y relaciones de modificación/sustitución. Las versiones anteriores no se sobrescriben en la futura biblioteca documental.
+Cada documento debe tener identificador estable, clasificación, título exacto, entidad emisora, fecha, edición, URL de origen, nombre de archivo, SHA-256 calculado localmente, fecha de consulta, estado de verificación y relaciones de modificación/sustitución. Las versiones anteriores no se sobrescriben en la futura biblioteca documental.
