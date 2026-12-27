@@ -2,8 +2,8 @@
 
 **Proyecto:** JARVIS / Agent-to-Education  
 **Corte de inventario:** 27 de diciembre de 2026  
-**Alcance:** archivos visibles en la rama `main` y clasificación preliminar.  
-**Limitación:** los PDF se identifican por nombre, metadatos Git y referencias institucionales; no se ha completado la inspección local de portada/contenido ni el cálculo SHA-256 de sus bytes.
+**Alcance:** archivos visibles en la rama `main`, identificación bibliográfica preliminar y estado de verificación.  
+**Limitación:** la identidad de SRC-006 se registra conforme a la aclaración del usuario y se contrasta con el catálogo institucional SED. No se ha inspeccionado todavía la portada del binario ni calculado su SHA-256 local.
 
 ## Criterios
 
@@ -22,18 +22,19 @@
 | SRC-003 | Ley 934 de 2004 — Política de Desarrollo Nacional de la Educación Física | Norma jurídica | `docs/Ley_934_de_2004.pdf` | 73,811 B | `1397626a37ecc94148947238e51e8df6e2f904b1` | Presente; falta verificar edición, contenido y modificaciones. |
 | SRC-004 | Educación Física, Recreación y Deportes — Serie Lineamientos Curriculares (identificación preliminar por recurso MEN) | Referente curricular | `docs/articles-339975_recurso_15.pdf` | 6,319,125 B | `5d6d85c35fc99b1388303c764134450035a1c6ed` | Presente; confirmar portada, título exacto, año y edición. |
 | SRC-005 | Orientaciones Pedagógicas para la Educación Física, Recreación y Deporte — Documento No. 15 (identificación por nombre de archivo) | Orientación pedagógica | `docs/articles-340033_archivo_pdf_Orientaciones_EduFisica_Rec_Deporte.pdf` | 989,653 B | `5c6fac808b099d620e448079de1168edc8be61fa` | Presente; confirmar portada, créditos, fecha y edición. |
-| SRC-006 | Orientaciones curriculares para la educación física, recreación y deportes en educación básica y media (identificación preliminar por recurso MEN) | Referente / orientación curricular | `docs/articles-411706_recurso_3.pdf` | 22,316,933 B | `4af9dfdf4974c1159d4fcb44285718874c2a0670` | Presente; confirmar portada, créditos, fecha y edición. |
-| SRC-007 | Documento aún no identificado; posible fuente territorial o complemento del corpus | Pendiente de clasificación | `docs/articles-379705_recurso_10.pdf` | 22,506,791 B | `91940f79dd290a2a3d3d22ed3273c6006b9127d8` | Nuevo archivo detectado en commit `90ed122`; PDF recuperado en base64 desde GitHub, pero aún no inspeccionado semánticamente. No asignar a SED Bogotá sin comprobar portada y metadatos. |
+| SRC-006 | *Orientaciones para el área de Educación Física, Recreación y Deporte: currículo para la excelencia académica y la formación integral* — SED Bogotá / Universidad de los Andes, 2014 | Orientación curricular territorial | `docs/articles-411706_recurso_3.pdf` | 22,316,933 B | `4af9dfdf4974c1159d4fcb44285718874c2a0670` | Identificación reportada por el usuario y corroborada bibliográficamente en catálogo SED: 2014, 57 páginas, ISBN 9789588878218. Pendiente cotejar portada y contenido del binario. |
+| SRC-007 | *Orientaciones pedagógicas para la educación inicial de niñas y niños pertenecientes a comunidades de grupos étnicos* — MEN / OEI, 2018 | Orientación pedagógica diferencial e intercultural | `docs/articles-379705_recurso_10.pdf` | 22,506,791 B | `91940f79dd290a2a3d3d22ed3273c6006b9127d8` | Identificación preliminar corroborada por referencias públicas que citan el recurso MEN con este nombre. Pendiente cotejar portada, créditos, paginación y edición del binario. No es un documento específico de Educación Física; puede aportar contexto transversal sobre educación inicial, diversidad cultural e interculturalidad. |
 
 ## Fuentes institucionales de referencia
 
 - Ley 115 de 1994: [Gestor Normativo de Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=292).
 - Ley 181 de 1995: [Gestor Normativo de Función Pública](https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3424).
 - Ley 934 de 2004: [Gestor Normativo de Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15592).
-- Lineamientos Curriculares: [MEN — Lineamientos Curriculares](https://www.mineducacion.gov.co/1780/w3-article-339975.html).
+- Lineamientos Curriculares: [MEN — recurso 339975](https://www.mineducacion.gov.co/1780/w3-article-339975.html).
 - Documento 15: [MEN — PDF oficial](https://www.mineducacion.gov.co/1780/articles-340033_archivo_pdf_Orientaciones_EduFisica_Rec_Deporte.pdf).
-- Orientaciones Curriculares: [MEN — PDF oficial](https://www.mineducacion.gov.co/1780/articles-411706_recurso_3.pdf).
-- Orientaciones SED Bogotá: [Catálogo Centro de Documentación SED](https://cendoc.educacionbogota.edu.co/cgi-bin/koha/opac-detail.pl?biblionumber=147) y [PDF del repositorio SED](https://repositoriosed.educacionbogota.edu.co/bitstream/001/961/1/EDUCACION_FISICA.pdf). El catálogo identifica la obra *Orientaciones para el área de Educación Física, Recreación y Deporte: currículo para la excelencia académica y la formación integral*, publicada en Bogotá por Secretaría de Educación del Distrito y Universidad de los Andes en 2014, 57 páginas, ISBN 9789588878218. Esta referencia bibliográfica no demuestra por sí sola que SRC-007 sea ese PDF.
+- SRC-006, Orientaciones SED Bogotá: [Catálogo Centro de Documentación SED](https://cendoc.educacionbogota.edu.co/cgi-bin/koha/opac-detail.pl?biblionumber=147) y [PDF del repositorio SED](https://repositoriosed.educacionbogota.edu.co/bitstream/001/961/1/EDUCACION_FISICA.pdf). El catálogo registra publicación conjunta de Secretaría de Educación del Distrito y Universidad de los Andes, Bogotá, 2014, 57 páginas, ISBN 9789588878218.
+- SRC-007, Orientaciones para educación inicial de comunidades étnicas: [MEN — recurso 379705](https://www.mineducacion.gov.co/1780/articles-379705_recurso_10.pdf). Las referencias públicas lo identifican como publicación de 2018 del MEN / OEI.
+- **Fuente distinta pendiente de incorporación/cotejo:** el MEN también enlaza un recurso denominado *Orientaciones Curriculares para el Área de Educación Física, Recreación y Deportes* bajo el identificador 411706. No se debe confundir automáticamente esa referencia web con SRC-006: el archivo local se registra como la obra SED de 2014 según la aclaración del usuario y el registro bibliográfico SED. Si el recurso MEN 411706 es requerido para el corpus, debe descargarse y registrarse como una fuente separada tras verificar su identidad.
 
 ## Documentos institucionales pendientes
 
@@ -45,20 +46,22 @@
 
 ## Hallazgos
 
-1. Hay **siete PDF presentes** en `docs/`: tres leyes y cuatro documentos todavía por verificar en contenido (tres recursos previamente identificados como MEN y el nuevo SRC-007).
-2. El catálogo SED confirma una obra territorial de 2014, pero todavía no se ha demostrado que el nuevo archivo corresponda a ella.
-3. Los siete PDF permanecen en `docs/`; no se han movido a subcarpetas de la biblioteca.
-4. Los nombres de archivo permiten una clasificación preliminar, no sustituyen la inspección del documento.
-5. Los SHA listados son blobs Git; no se ha calculado SHA-256 de los archivos.
-6. No se declara ninguna ley como íntegramente vigente ni se certifica que los PDF sean textos consolidados.
+1. Hay **siete PDF presentes** en `docs/`: tres normas jurídicas y cuatro orientaciones/referentes pedagógicos o curriculares.
+2. SRC-006 queda identificado como la obra territorial SED Bogotá de 2014, conforme a la aclaración del usuario y al catálogo bibliográfico institucional. Falta el cotejo visual del PDF local.
+3. SRC-007 es una orientación MEN/OEI de 2018 sobre educación inicial de niñas y niños de comunidades de grupos étnicos. Su pertinencia es transversal y no sustituye fuentes específicas de Educación Física.
+4. La referencia web MEN con identificador 411706 debe tratarse como fuente distinta hasta cotejarla; no se atribuye al binario local sin evidencia documental.
+5. Los siete PDF permanecen en `docs/`; no se han movido a subcarpetas de la biblioteca.
+6. Los SHA listados son blobs Git; no se ha calculado SHA-256 de los archivos.
+7. No se declara ninguna ley como íntegramente vigente ni se certifica que los PDF sean textos consolidados.
 
 ## Tareas de verificación pendientes
 
 - [ ] Inspeccionar los siete PDF: portada, título, entidad emisora, fecha, edición, páginas y contenido.
 - [ ] Calcular SHA-256 local de cada archivo y registrar tamaño/fecha de descarga.
 - [ ] Comparar las leyes con textos oficiales actualizados y construir matriz de artículos modificados, adicionados o derogados.
-- [ ] Confirmar la identidad bibliográfica de SRC-004, SRC-005 y SRC-006.
-- [ ] Identificar SRC-007 y comprobar si corresponde al documento SED Bogotá de 2014 u otra fuente.
+- [ ] Confirmar la identidad bibliográfica de SRC-004 y SRC-005.
+- [ ] Cotejar SRC-006 contra el registro y PDF oficial SED; resolver documentalmente la posible confusión con el recurso MEN 411706.
+- [ ] Cotejar SRC-007 contra la publicación MEN/OEI 2018 y determinar su pertinencia en la biblioteca transversal.
 - [ ] Recibir PEI, SIEE y documentos institucionales por canal seguro; mantenerlos fuera de Git.
 - [ ] Aprobar el catálogo con el docente antes de cargar el corpus a la futura biblioteca de JARVIS.
 
